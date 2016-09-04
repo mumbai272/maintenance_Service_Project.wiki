@@ -1,7 +1,9 @@
 # Rest API Documentation
 ## Comapany Rest API
-### GET: /api/client/{ComapanyId}?clientId=xxx
+### GET: /api/client/{ComapanyId}?clientId=xxx&fetchAddress=true
 Return the company data for passed company id and client id.
+* fetchAddress: return the address of company if it is true. Default value is false.
+ 
 #### Request: api/client/1?clintId=2
 #### Response:
 {
