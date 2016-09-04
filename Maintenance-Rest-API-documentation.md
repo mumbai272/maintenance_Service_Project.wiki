@@ -1,6 +1,7 @@
 # Rest API Documentation
 ## Comapany Rest API
-### GET: /api/company/{ComapanyId}?clintId=xxx
+### GET: /api/company/{ComapanyId}?clientId=xxx
+Return the company data for passed company id and client id.
 #### Request: api/company/1?clintId=2
 #### Response:
 {
@@ -34,6 +35,7 @@
 
 
 ### POST:/api/company
+Create new client data into system for passed companyId. 
 #### Request:
 {
 	"companyId": 1,
