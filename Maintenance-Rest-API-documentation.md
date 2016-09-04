@@ -1,5 +1,37 @@
 # Rest API Documentation
 ## Comapany Rest API
 ### GET: /api/company/{ComapanyId}?clintId=xxx
+#### Request: api/company/1?clintId=2
+#### Response:
+{
+  "statusCode": 1,
+  "msg": "SUCCESS",
+  "data": {
+    "companyId": 1,
+    "clientId": 2,
+    "clientName": "TRO",
+    "description": "Trolion",
+    "address": {
+      "addressId": 2,
+      "addressDesc": "Trolion OFFICE",
+      "street1": "no 29 SVS",
+      "street2": "KSL-II stage",
+      "street3": "Hebbal",
+      "country": "India",
+      "state": "Karnataka",
+      "city": "Bangalore",
+      "location": "Hebbal",
+      "zipCode": "560021",
+      "phoneNo": null,
+      "mobileNo": "9448123456",
+      "faxNo": "080-3111111111",
+      "website": "",
+      "mailId": "test@test.com"
+    }
+  }
+}
+
+
 
 ### POST:/api/company
+
