@@ -35,3 +35,31 @@
 
 ### POST:/api/company
 #### Request:
+{
+	"companyId": 1,
+	"clientName": "Amazon",
+	"description": "amazon test",
+	"address": {
+		"addressDesc": "Amazon OFFICE",
+		"street1": "no 29 SVS",
+		"street2": "KSL-II stage",
+		"street3": "vijaynagar",
+		"country": "India",
+		"state": "Karnataka",
+		"city": "Bangalore",
+		"location": "vijaynagar",
+		"zipCode": "560021",
+		"phoneNo": null,
+		"mobileNo": "9448123456",
+		"faxNo": "080-3111111111",
+		"website": "",
+		"mailId": "test@test.com"
+	}
+}
+#### Request:
+
+{
+"statusCode": 1
+"msg": "Successfully created"
+"data": null
+}
