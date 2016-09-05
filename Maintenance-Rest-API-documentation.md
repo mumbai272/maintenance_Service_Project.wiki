@@ -67,3 +67,49 @@ Create new client data into system for passed company Id.
 "msg": "Successfully created"
 "data": null
 }
+
+## Machine Rest API
+
+### GET: api/machine/{type}?companyId=xxx
+Get the details about the machinmade, machinetype, machinemodel, machineSpare.
+
+type : machinmade |machinetype |machinemodel|machineSpare
+
+Example : api/machine/machineSpare?companyId=1
+
+#### Response:
+{
+  "statusCode": 1,
+  "msg": "SUCCESS",
+  "data": [
+    {
+      "companyId": 1,
+      "machineId": 1,
+      "machineName": "HDD",
+      "type": null,
+      "description": "Hard disk",
+      "rate": 100
+    },
+    {
+      "companyId": 1,
+      "machineId": 2,
+      "machineName": "CD",
+      "type": null,
+      "description": "CD drive",
+      "rate": 100
+    },
+    {
+      "companyId": 1,
+      "machineId": 3,
+      "machineName": "SDD",
+      "type": null,
+      "description": "SD hard disk",
+      "rate": 200
+    }
+  ]
+}
+
+ 
+
+
+
