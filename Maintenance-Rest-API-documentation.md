@@ -109,7 +109,25 @@ Example : api/machine/machineSpare?companyId=1
   ]
 }
 
- 
+
+## Asset Rest API
+
+### Post: /api/asset
+
+#### Request:
+
+{ "companyId":1,
+"clientId":2,
+"machineType":1,
+"machineMake":1,
+"machineModel":1,
+"assetNo":"1",
+"assetDescription":"assetDescription test",
+"manifactureSLNo":"sl-01",
+"instSLNo":"slNo-01",
+  "dataOfMfg":"1990-02-01",
+"installDate":"1990-06-01"
+}
 
 
 
