@@ -73,7 +73,7 @@ Create new client data into system for passed company Id.
 ### GET: api/machine/{type}?companyId=xxx
 Get the details about the machinmade, machinetype, machinemodel, machineSpare.
 
-type : machinmade |machinetype |machinemodel|machineSpare
+type : machinemake |machinetype |machinemodel|machineSpare
 
 Example : api/machine/machineSpare?companyId=1
 
