@@ -130,4 +130,39 @@ Example : api/machine/machineSpare?companyId=1
 }
 
 
+## Login Rest API
 
+### Post:/api/login
+#### Request:
+
+{
+	"username":"vinayak123",
+	"password":"password123"
+}
+
+#### Response:
+
+{
+  "statusCode": 1,
+  "msg": "SUCCESS",
+  "data": {
+    "user": {
+      "userId": 1,
+      "userName": "vinayak123",
+      "firstName": "vinayak",
+      "middleName": null,
+      "lastName": "mumbai",
+      "phoneno": "97420256792",
+      "role": null,
+      "gender": "M"
+    },
+    "company": {
+      "companyId": 1,
+      "clientId": 1,
+      "clientName": "UPN",
+      "description": "Upnal CNC",
+      "address": null
+    },
+    "token": "114741364715884C0C3=="
+  }
+}
