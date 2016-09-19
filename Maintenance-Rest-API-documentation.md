@@ -167,7 +167,7 @@ Example : api/machine/machineSpare?companyId=1
   }
 }
 
-### Post:/api/logout/{userId}
+### GET:/api/logout/{userId}
 #### Request:/api/logout/1
 
 ##### Response
