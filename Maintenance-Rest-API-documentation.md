@@ -153,7 +153,7 @@ Example : api/machine/machineSpare?companyId=1
       "middleName": null,
       "lastName": "mumbai",
       "phoneno": "97420256792",
-      "role": null,
+      "role": "admin",
       "gender": "M"
     },
     "company": {
@@ -165,4 +165,15 @@ Example : api/machine/machineSpare?companyId=1
     },
     "token": "114741364715884C0C3=="
   }
+}
+
+### Post:/api/logout/{userId}
+#### Request:/api/logout/1
+
+##### Response
+
+{
+  "statusCode": 1,
+  "msg": "SUCCESS",
+  "data": "Logout SuccessFull"
 }
