@@ -1,72 +1,131 @@
-# Rest API Documentation
+#Rest API Documentation
+## Login Rest API
+
+### Post:/api/login
+#### Request:
+
+    {
+	 "username":"vinayak123",
+	 "password":"password123"
+    }
+
+#### Response:
+
+    {
+      "statusCode": 1,
+       "msg": "SUCCESS",
+       "data": {
+       "user": {
+       "userId": 1,
+       "userName": "vinayak123",
+       "firstName": "vinayak",
+       "middleName": null,
+       "lastName": "mumbai",
+       "phoneno": "97420256792",
+       "role": "admin",
+       "gender": "M"
+      },
+       "company": {
+                "companyId": 1,
+                "clientId": 1,
+                "clientName": "UPN",
+                "description": "Upnal CNC",
+                "address": null
+                },
+         "token": "114741364715884C0C3=="
+       }
+      }
+
+### GET: /api/logout/{userId}
+#### Request:/api/logout/1
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
+
+##### Response
+
+    {
+      "statusCode": 1,
+      "msg": "SUCCESS",
+      "data": "Logout SuccessFull"
+    }
+
 ## Comapany Rest API
 ### GET: /api/client/{ComapanyId}?clientId=xxx&fetchAddress=true
 Return the company data for passed company id and client id.
 * fetchAddress: return the address of company if it is true. Default value is false.
  
 #### Request: api/client/1?clintId=2
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
+
 #### Response:
-{
-  "statusCode": 1,
-  "msg": "SUCCESS",
-  "data": {
-    "companyId": 1,
-    "clientId": 2,
-    "clientName": "TRO",
-    "description": "Trolion",
-    "address": {
-      "addressId": 2,
-      "addressDesc": "Trolion OFFICE",
-      "street1": "no 29 SVS",
-      "street2": "KSL-II stage",
-      "street3": "Hebbal",
-      "country": "India",
-      "state": "Karnataka",
-      "city": "Bangalore",
-      "location": "Hebbal",
-      "zipCode": "560021",
-      "phoneNo": null,
-      "mobileNo": "9448123456",
-      "faxNo": "080-3111111111",
-      "website": "",
-      "mailId": "test@test.com"
-    }
-  }
-}
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "data": {
+		"companyId": 1,
+		"clientId": 2,
+		"clientName": "TRO",
+		"description": "Trolion",
+		"address": {
+		  "addressId": 2,
+		  "addressDesc": "Trolion OFFICE",
+		  "street1": "no 29 SVS",
+		  "street2": "KSL-II stage",
+		  "street3": "Hebbal",
+		  "country": "India",
+		  "state": "Karnataka",
+		  "city": "Bangalore",
+		  "location": "Hebbal",
+		  "zipCode": "560021",
+		  "phoneNo": null,
+		  "mobileNo": "9448123456",
+		  "faxNo": "080-3111111111",
+		  "website": "",
+		  "mailId": "test@test.com"
+		}
+	  }
+	}
 
 
 
 ### POST:/api/client
 Create new client data into system for passed company Id. 
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
 #### Request:
-{
-	"companyId": 1,
-	"clientName": "Amazon",
-	"description": "amazon test",
-	"address": {
-		"addressDesc": "Amazon OFFICE",
-		"street1": "no 29 SVS",
-		"street2": "KSL-II stage",
-		"street3": "vijaynagar",
-		"country": "India",
-		"state": "Karnataka",
-		"city": "Bangalore",
-		"location": "vijaynagar",
-		"zipCode": "560021",
-		"phoneNo": null,
-		"mobileNo": "9448123456",
-		"faxNo": "080-3111111111",
-		"website": "",
-		"mailId": "test@test.com"
+	{
+		"companyId": 1,
+		"clientName": "Amazon",
+		"description": "amazon test",
+		"address": {
+			"addressDesc": "Amazon OFFICE",
+			"street1": "no 29 SVS",
+			"street2": "KSL-II stage",
+			"street3": "vijaynagar",
+			"country": "India",
+			"state": "Karnataka",
+			"city": "Bangalore",
+			"location": "vijaynagar",
+			"zipCode": "560021",
+			"phoneNo": null,
+			"mobileNo": "9448123456",
+			"faxNo": "080-3111111111",
+			"website": "",
+			"mailId": "test@test.com"
+		}
 	}
-}
-#### Request:
 
-{
-"statusCode": 1
-"msg": "Successfully created"
-"data": null
-}
+#### Response:
+
+	{
+		"statusCode": 1
+		"msg": "Successfully created"
+		"data": null
+	}
 
 ## Machine Rest API
 
@@ -76,104 +135,63 @@ Get the details about the machinmade, machinetype, machinemodel, machineSpare.
 type : machinemake |machinetype |machinemodel|machineSpare
 
 Example : api/machine/machineSpare?companyId=1
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
 
 #### Response:
-{
-  "statusCode": 1,
-  "msg": "SUCCESS",
-  "data": [
-    {
-      "companyId": 1,
-      "machineId": 1,
-      "machineName": "HDD",
-      "type": null,
-      "description": "Hard disk",
-      "rate": 100
-    },
-    {
-      "companyId": 1,
-      "machineId": 2,
-      "machineName": "CD",
-      "type": null,
-      "description": "CD drive",
-      "rate": 100
-    },
-    {
-      "companyId": 1,
-      "machineId": 3,
-      "machineName": "SDD",
-      "type": null,
-      "description": "SD hard disk",
-      "rate": 200
-    }
-  ]
-}
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "data": [
+		{
+		  "companyId": 1,
+		  "machineId": 1,
+		  "machineName": "HDD",
+		  "type": null,
+		  "description": "Hard disk",
+		  "rate": 100
+		},
+		{
+		  "companyId": 1,
+		  "machineId": 2,
+		  "machineName": "CD",
+		  "type": null,
+		  "description": "CD drive",
+		  "rate": 100
+		},
+		{
+		  "companyId": 1,
+		  "machineId": 3,
+		  "machineName": "SDD",
+		  "type": null,
+		  "description": "SD hard disk",
+		  "rate": 200
+		}
+	  ]
+	}
 
 
 ## Asset Rest API
 
 ### Post: /api/asset
-
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
 #### Request:
 
-{ "companyId":1,
-"clientId":2,
-"machineType":1,
-"machineMake":1,
-"machineModel":1,
-"assetNo":"1",
-"assetDescription":"assetDescription test",
-"manifactureSLNo":"sl-01",
-"instSLNo":"slNo-01",
-  "dataOfMfg":"1990-02-01",
-"installDate":"1990-06-01"
-}
+	{ 
+		"companyId":1,
+		"clientId":2,
+		"machineType":1,
+		"machineMake":1,
+		"machineModel":1,
+		"assetNo":"1",
+		"assetDescription":"assetDescription test",
+		"manifactureSLNo":"sl-01",
+		"instSLNo":"slNo-01",
+		"dataOfMfg":"1990-02-01",
+		"installDate":"1990-06-01"
+	}
 
 
-## Login Rest API
-
-### Post:/api/login
-#### Request:
-
-{
-	"username":"vinayak123",
-	"password":"password123"
-}
-
-#### Response:
-
-{
-  "statusCode": 1,
-  "msg": "SUCCESS",
-  "data": {
-    "user": {
-      "userId": 1,
-      "userName": "vinayak123",
-      "firstName": "vinayak",
-      "middleName": null,
-      "lastName": "mumbai",
-      "phoneno": "97420256792",
-      "role": "admin",
-      "gender": "M"
-    },
-    "company": {
-      "companyId": 1,
-      "clientId": 1,
-      "clientName": "UPN",
-      "description": "Upnal CNC",
-      "address": null
-    },
-    "token": "114741364715884C0C3=="
-  }
-}
-
-### GET:/api/logout/{userId}
-#### Request:/api/logout/1
-
-##### Response
-
-{
-  "statusCode": 1,
-  "msg": "SUCCESS",
-  "data": "Logout SuccessFull"
-}
