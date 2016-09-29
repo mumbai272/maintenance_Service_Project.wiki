@@ -1,7 +1,7 @@
 #Rest API Documentation
 ## Login Rest API
 
-### Post:/api/login
+### Post: /api/login
 #### Request:
 
     {
@@ -91,7 +91,7 @@ Return the company data for passed company id and client id.
 
 
 
-### POST:/api/client
+### POST: /api/client
 Create new client data into system for passed company Id. 
 #### Header
     Content-Type : For getting the json data pass application/json   
@@ -129,7 +129,7 @@ Create new client data into system for passed company Id.
 
 ## Machine Rest API
 
-### GET: api/machine/{type}?companyId=xxx
+### GET: /api/machine/{type}?companyId=xxx
 Get the details about the machinmade, machinetype, machinemodel, machineSpare.
 
 type : machinemake |machinetype |machinemodel|machineSpare
