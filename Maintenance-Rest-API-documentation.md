@@ -53,7 +53,7 @@
 ## User Rest API
 
 ### Post: /api/user/register
-This API is for registration user is not activated until admin approves the registration. 
+This API is for user registration. Users are not activated until admin approves the registration. 
 #### Request:
 	{
 		"userName":"admin123",
