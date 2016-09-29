@@ -50,6 +50,65 @@
       "data": "Logout SuccessFull"
     }
 
+## User Rest API
+
+### Post: /api/user/register
+This API is for registration user is not activated until admin approves the registration. 
+#### Request:
+	{
+		"userName":"admin123",
+		"password":"password123",
+		"name":"admin",
+		"phoneno":"9742025793",
+		"emailId":"anand123@gmail.com",
+		"client":"Trolian"
+	}
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "User registration is successful",
+	  "data": null
+	}
+### GET: /api/user/{companyId}?status=r
+This API is get users list for company. Status is optional field, by default it is gets active user.
+Possible value for the status are a,r,d and n.
+#### Request: /api/user/1?status=r
+#### Response
+	{
+		"statusCode": 1,
+		"msg": "SUCCESS",
+		"data": {
+			"users": [
+				{
+					"userId": 2,
+					"userName": "97fE",
+					"firstName": "Amit",
+					"middleName": null,
+					"lastName": null,
+					"phoneno": "9742025793",
+					"role": null,
+					"gender": null,
+					"emailId": "amit123@gmail.com"
+				},
+				{
+					"userId": 4,
+					"userName": "PfxBw",
+					"firstName": "Anand",
+					"middleName": null,
+					"lastName": null,
+					"phoneno": "9742025793",
+					"role": null,
+					"gender": null,
+					"emailId": "anand123@gmail.com"
+				}
+			]
+		}
+	}
+
 ## Comapany Rest API
 ### GET: /api/client/{ComapanyId}?clientId=xxx&fetchAddress=true
 Return the company data for passed company id and client id.
