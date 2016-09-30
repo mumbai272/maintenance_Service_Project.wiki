@@ -260,6 +260,10 @@ Example : api/machine/machineSpare?companyId=1
 		"warrantyStartDate":"1990-06-01",
 		"warrantyEndDate":"1994-02-01"
 	}
-
-
+#### Response
+	{
+	  "statusCode": 1,
+	  "msg": "Successfully created",
+	  "data": null
+	}
 
