@@ -191,7 +191,7 @@ Create new client data into system for passed company Id.
 ### GET: /api/machine/{type}?companyId=xxx
 Get the details about the machinmade, machinetype, machinemodel, machineSpare.
 
-type : machinemake |machinetype |machinemodel|machineSpare
+    type : machinemake |machinetype |machinemodel|machineSpare
 
 Example : api/machine/machineSpare?companyId=1
 #### Header
@@ -237,9 +237,7 @@ Example : api/machine/machineSpare?companyId=1
 #### Header
     Content-Type : For getting the json data pass application/json   
     token : Get token value on successful login, pass that.
-#### Request:
-
-	
+#### Request:	
 	{ 
 		"companyId":1,
 		"clientId":2,
@@ -247,7 +245,7 @@ Example : api/machine/machineSpare?companyId=1
 		"machineMake":2,
 		"machineModel":1,
 		"assetNo":"1",
-		"assetDescription":"wood cutter",
+		"assetDescription":"Driller",
 		"manifactureSLNo":"sl-02",
 		"instSLNo":"INSTNo-01",
 		"dataOfMfg":"1990-02-01",
@@ -258,7 +256,9 @@ Example : api/machine/machineSpare?companyId=1
 		"purchaseCost":10000,    
 		"isWarranty":"T",    
 		"warrantyStartDate":"1990-06-01",
-		"warrantyEndDate":"1994-02-01"
+		"warrantyEndDate":"1994-02-01",
+		"isActive":"T",    
+		"status":"Active"
 	}
 #### Response
 	{
