@@ -239,18 +239,27 @@ Example : api/machine/machineSpare?companyId=1
     token : Get token value on successful login, pass that.
 #### Request:
 
+	
 	{ 
 		"companyId":1,
 		"clientId":2,
 		"machineType":1,
-		"machineMake":1,
+		"machineMake":2,
 		"machineModel":1,
 		"assetNo":"1",
-		"assetDescription":"assetDescription test",
-		"manifactureSLNo":"sl-01",
-		"instSLNo":"slNo-01",
+		"assetDescription":"wood cutter",
+		"manifactureSLNo":"sl-02",
+		"instSLNo":"INSTNo-01",
 		"dataOfMfg":"1990-02-01",
-		"installDate":"1990-06-01"
+		"installDate":"1990-06-01",
+		"assetUsage":20,    
+		"assetImage":"",    
+		"location":"Bangalore",    
+		"purchaseCost":10000,    
+		"isWarranty":"T",    
+		"warrantyStartDate":"1990-06-01",
+		"warrantyEndDate":"1994-02-01"
 	}
+
 
 
