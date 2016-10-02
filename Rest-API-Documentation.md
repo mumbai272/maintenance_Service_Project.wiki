@@ -1,4 +1,4 @@
-# **Rest API Documentation**
+# **Index**
 * [Login Rest API](https://github.com/mumbai272/maintenance_Service_Project/wiki/Maintenance-Rest-API-documentation#login-rest-api)
 * [User Rest API](https://github.com/mumbai272/maintenance_Service_Project/wiki/Maintenance-Rest-API-documentation#user-rest-api)
 * [Company Rest API](https://github.com/mumbai272/maintenance_Service_Project/wiki/Maintenance-Rest-API-documentation#company-rest-api)
