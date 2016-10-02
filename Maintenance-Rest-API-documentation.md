@@ -134,7 +134,7 @@ This API is allows the admin user to approve the user registration request.
 Return the company data for passed company id and client id.
 * fetchAddress: return the address of company if it is true. Default value is false.
  
-#### Request: api/client/1?clintId=2
+#### Request: api/client/1?clientId=2
 #### Header
     Content-Type : For getting the json data pass application/json   
     token : Get token value on successful login, pass that.
