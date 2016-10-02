@@ -129,7 +129,7 @@ This API is allows the admin user to approve the user registration request.
 	  "msg": "User approval is successful",
 	  "data": null
 	}
-## Comapany Rest API
+## Company Rest API
 ### GET: /api/client/{ComapanyId}?clientId=xxx&fetchAddress=true
 Return the company data for passed company id and client id.
 * fetchAddress: return the address of company if it is true. Default value is false.
