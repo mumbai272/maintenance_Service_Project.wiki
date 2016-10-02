@@ -73,10 +73,14 @@ This API is for user registration. Users are not activated until admin approves 
 	  "msg": "User registration is successful",
 	  "data": null
 	}
-### GET: /api/user/{companyId}?status=r
+### GET: /api/user?status=r&companyId=xxx&fetchAddress=true
 This API is get users list for company. Status is optional field, by default it is gets active user.
 Possible value for the status are a,r,d and n.
-#### Request: /api/user/1?status=r
+#### Request: /api/user?status=r&companyId=1&fetchAddress=true
+#### Request parameter.
+    status: It optional field. If not passed by default it will fetch active(a) user. Possible values a,r,d and n.
+    companyId: To get the user belongs to passed company
+    fetchAddress: It is boolean value true/ false. if true it will return address details along with user details.
 #### Response
 	{
 		"statusCode": 1,
@@ -108,7 +112,23 @@ Possible value for the status are a,r,d and n.
 			]
 		}
 	}
-
+### UPDATE: /api/user/approve
+This API is allows the admin user to approve the user registration request.
+#### Request: 
+	{
+		"userId":1,
+		"roleTypeId":1,
+		"clientId":2
+	}
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "User approval is successful",
+	  "data": null
+	}
 ## Comapany Rest API
 ### GET: /api/client/{ComapanyId}?clientId=xxx&fetchAddress=true
 Return the company data for passed company id and client id.
