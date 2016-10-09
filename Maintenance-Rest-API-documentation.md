@@ -286,4 +286,73 @@ Example : api/machine/machineSpare?companyId=1
 	  "msg": "Successfully created",
 	  "data": null
 	}
+### GET api/asset?status=xxx
+Get the Asset for logged in user base on the role. If Logged in user role is admin it gets all the assets of its client. If logged in user is client it will gets the asset of his company.
+#### Request Parameter
+    status: pass the required status like, A,D by default this api get the Active Assets
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.	
+	
+#### Response
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "data": {
+		"assets": [
+		  {
+			"companyId": 1,
+			"clientId": 3,
+			"machineType": {
+			  "companyId": 1,
+			  "machineId": 1,
+			  "machineName": "SERVER",
+			  "type": null,
+			  "description": "Server machines",
+			  "rate": null
+			},
+			"machineMake": {
+			  "companyId": 1,
+			  "machineId": 2,
+			  "machineName": "DELL",
+			  "type": null,
+			  "description": "",
+			  "rate": null
+			},
+			"machineModel": {
+			  "companyId": 1,
+			  "machineId": 1,
+			  "machineName": "HPSLIM",
+			  "type": null,
+			  "description": "HP SLIM MODEL",
+			  "rate": null
+			},
+			"assetNo": "1",
+			"assetDescription": "wood cutter",
+			"manifactureSLNo": "sl-02",
+			"instSLNo": "INSTNo-01",
+			"dataOfMfg": "1990-02-01",
+			"installDate": "1990-06-01",
+			"uomId": null,
+			"timeUnit": null,
+			"assetUsage": 20,
+			"assetImage": "",
+			"location": "Bangalore",
+			"purchaseCost": 10000,
+			"isWarranty": "T",
+			"warrantyStartDate": "1990-06-01",
+			"warrantyEndDate": "1994-02-01",
+			"rating": null,
+			"isActive": null,
+			"status": "A",
+			"entryBy": null,
+			"entryDate": null,
+			"modifiedBy": null,
+			"modifiedDate": null,
+			"authenticatedBy": null,
+			"authenticateDate": null
+		  }
+		]
+	  }
+	}
 
