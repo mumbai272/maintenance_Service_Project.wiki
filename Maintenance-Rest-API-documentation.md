@@ -356,9 +356,14 @@ Get the Asset for logged in user base on the role. If Logged in user role is adm
 	  }
 	}
 
-## Maintenance type Rest API
+## Maintenance Type Rest API
 
 ### GET: /api/maintenaceType/{companyId}
+Returns the maintenance type for the company.
+#### Header
+    Content-Type : For getting the json data pass application/json   
+    token : Get token value on successful login, pass that.
+
 #### Response:
 	{
 	  "statusCode": 1,
