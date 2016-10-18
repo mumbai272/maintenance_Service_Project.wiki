@@ -356,3 +356,29 @@ Get the Asset for logged in user base on the role. If Logged in user role is adm
 	  }
 	}
 
+## Maintenance type Rest API
+
+### GET: /api/maintenaceType/{companyId}
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "data": {
+		"maintenanceTypes": [
+		  {
+			"typeId": 1,
+			"typeCode": "Planned",
+			"typeDesc": "Planned Maintenance",
+			"planned_maint": "T",
+			"breakdown": "F"
+		  },
+		  {
+			"typeId": 2,
+			"typeCode": "BreakDown",
+			"typeDesc": "BreakDown Maintenance",
+			"planned_maint": "F",
+			"breakdown": "T"
+		  }
+		]
+	  }
+	}
