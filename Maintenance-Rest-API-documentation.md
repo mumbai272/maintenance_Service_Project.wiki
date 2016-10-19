@@ -10,31 +10,33 @@
     }
 
 #### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "user": {
+		"userId": 1,
+		"userName": "vinayak123",
+		"clientName": null,
+		"firstName": "vinayak",
+		"middleName": null,
+		"lastName": "mumbai",
+		"phoneno": "97420256792",
+		"role": "admin",
+		"gender": "M",
+		"emailId": "vinayak.s.mumbai@gmail.com",
+		"address": null
+	  },
+	  "company": {
+		"companyId": 1,
+		"clientId": 1,
+		"clientName": "UPN",
+		"description": "Upnal CNC",
+		"address": null
+	  },
+	  "token": "1_1476911644974_fNBVFRCNwjqs"
+	}
 
-    {
-      "statusCode": 1,
-       "msg": "SUCCESS",
-       "data": {
-       "user": {
-       "userId": 1,
-       "userName": "vinayak123",
-       "firstName": "vinayak",
-       "middleName": null,
-       "lastName": "mumbai",
-       "phoneno": "97420256792",
-       "role": "admin",
-       "gender": "M"
-      },
-       "company": {
-                "companyId": 1,
-                "clientId": 1,
-                "clientName": "UPN",
-                "description": "Upnal CNC",
-                "address": null
-                },
-         "token": "114741364715884C0C3=="
-       }
-      }
+    
 
 ### GET: /api/logout/{userId}
 #### Request:/api/logout/1
