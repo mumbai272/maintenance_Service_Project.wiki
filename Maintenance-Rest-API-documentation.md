@@ -41,6 +41,7 @@
 #### Header
     Content-Type : For getting the json data pass application/json   
     token : Get token value on successful login, pass that.
+Accept : For getting the json data pass application/json   
 
 ##### Response
 
