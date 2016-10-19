@@ -39,16 +39,15 @@
 ### GET: /api/logout/{userId}
 #### Request:/api/logout/1
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
-Accept : For getting the json data pass application/json   
+    Accept : For getting the json data pass application/json   
 
 ##### Response
 
     {
       "statusCode": 1,
-      "msg": "SUCCESS",
-      "data": "Logout SuccessFull"
+      "msg":  "Logout SuccessFull"
     }
 
 ## User Rest API
@@ -64,20 +63,27 @@ This API is for user registration. Users are not activated until admin approves 
 		"emailId":"anand123@gmail.com",
 		"client":"Trolian"
 	}
+
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
 
 #### Response:
 	{
 	  "statusCode": 1,
 	  "msg": "User registration is successful",
-	  "data": null
 	}
 ### GET: /api/user?status=r&companyId=xxx&fetchAddress=true
 This API is get users list for company. Status is optional field, by default it is gets active user.
 Possible value for the status are a,r,d and n.
 #### Request: /api/user?status=r&companyId=1&fetchAddress=true
+
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+
 #### Request parameter.
     status: It optional field. If not passed by default it will fetch active(a) user. Possible values a,r,d and n.
     companyId: To get the user belongs to passed company
@@ -86,8 +92,7 @@ Possible value for the status are a,r,d and n.
 	{
 		"statusCode": 1,
 		"msg": "SUCCESS",
-		"data": {
-			"users": [
+		"users": [
 				{
 					"userId": 2,
 					"userName": "97fE",
@@ -112,7 +117,6 @@ Possible value for the status are a,r,d and n.
 				}
 			]
 		}
-	}
 ### UPDATE: /api/user/approve
 This API is allows the admin user to approve the user registration request.
 #### Request: 
@@ -122,13 +126,13 @@ This API is allows the admin user to approve the user registration request.
 		"clientId":2
 	}
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 #### Response:
 	{
 	  "statusCode": 1,
 	  "msg": "User approval is successful",
-	  "data": null
 	}
 ## Company Rest API
 ### GET: /api/client/{ComapanyId}?clientId=xxx&fetchAddress=true
@@ -137,36 +141,62 @@ Return the company data for passed company id and client id.
  
 #### Request: api/client/1?clientId=2
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 
 #### Response:
 	{
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
-	  "data": {
-		"companyId": 1,
-		"clientId": 2,
-		"clientName": "TRO",
-		"description": "Trolion",
-		"address": {
-		  "addressId": 2,
-		  "addressDesc": "Trolion OFFICE",
-		  "street1": "no 29 SVS",
-		  "street2": "KSL-II stage",
-		  "street3": "Hebbal",
-		  "country": "India",
-		  "state": "Karnataka",
-		  "city": "Bangalore",
-		  "location": "Hebbal",
-		  "zipCode": "560021",
-		  "phoneNo": null,
-		  "mobileNo": "9448123456",
-		  "faxNo": "080-3111111111",
-		  "website": "",
-		  "mailId": "test@test.com"
+	  "companys": [
+		{
+		  "companyId": 1,
+		  "clientId": 5,
+		  "clientName": "Amazon",
+		  "description": "amazon test",
+		  "address": {
+			"addressId": 17,
+			"addressDesc": "Amazon OFFICE",
+			"street1": "no 29 SVS",
+			"street2": "KSL-II stage",
+			"street3": "vijaynagar",
+			"country": "India",
+			"state": "Karnataka",
+			"city": "Bangalore",
+			"location": "vijaynagar",
+			"zipCode": "560021",
+			"phoneNo": null,
+			"mobileNo": "9448123456",
+			"faxNo": "080-3111111111",
+			"website": "test3.org",
+			"mailId": "test5@test.com"
+		  }
+		},
+		{
+		  "companyId": 1,
+		  "clientId": 2,
+		  "clientName": "TRO",
+		  "description": "Trolion",
+		  "address": {
+			"addressId": 14,
+			"addressDesc": "Trolion OFFICE",
+			"street1": "no 29 SVS",
+			"street2": "KSL-II stage",
+			"street3": "Hebbal",
+			"country": "India",
+			"state": "Karnataka",
+			"city": "Bangalore",
+			"location": "Hebbal",
+			"zipCode": "560021",
+			"phoneNo": null,
+			"mobileNo": "9448123956",
+			"faxNo": "080-3111111111",
+			"website": "test.rg",
+			"mailId": "test1@test.com"
+		  }
 		}
-	  }
+	  ]
 	}
 
 
@@ -174,8 +204,9 @@ Return the company data for passed company id and client id.
 ### POST: /api/client
 Create new client data into system for passed company Id. 
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 #### Request:
 	{
 		"companyId": 1,
@@ -204,7 +235,7 @@ Create new client data into system for passed company Id.
 	{
 		"statusCode": 1
 		"msg": "Successfully created"
-		"data": null
+		
 	}
 
 ## Machine Rest API
@@ -216,8 +247,9 @@ Get the details about the machinmade, machinetype, machinemodel, machineSpare.
 
 Example : api/machine/machineSpare?companyId=1
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 
 #### Response:
 	{
@@ -256,8 +288,9 @@ Example : api/machine/machineSpare?companyId=1
 
 ### Post: /api/asset
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 #### Request:	
 	{ 
 		"companyId":1,
@@ -285,22 +318,21 @@ Example : api/machine/machineSpare?companyId=1
 	{
 	  "statusCode": 1,
 	  "msg": "Successfully created",
-	  "data": null
 	}
 ### GET api/asset?status=xxx
 Get the Asset for logged in user base on the role. If Logged in user role is admin it gets all the assets of its client. If logged in user is client it will gets the asset of his company.
 #### Request Parameter
     status: pass the required status like, A,D by default this api get the Active Assets
 #### Header
-    Content-Type : For getting the json data pass application/json   
-    token : Get token value on successful login, pass that.	
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 	
 #### Response
 	{
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
-	  "data": {
-		"assets": [
+	  "assets": [
 		  {
 			"companyId": 1,
 			"clientId": 3,
@@ -355,22 +387,21 @@ Get the Asset for logged in user base on the role. If Logged in user role is adm
 		  }
 		]
 	  }
-	}
 
 ## Maintenance Type Rest API
 
 ### GET: /api/maintenaceType/{companyId}
 Returns the maintenance type for the company.
 #### Header
-    Content-Type : For getting the json data pass application/json   
+    Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 
 #### Response:
 	{
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
-	  "data": {
-		"maintenanceTypes": [
+	  "maintenanceTypes": [
 		  {
 			"typeId": 1,
 			"typeCode": "Planned",
@@ -387,4 +418,35 @@ Returns the maintenance type for the company.
 		  }
 		]
 	  }
+## Company Attribute Rest API
+
+### GET: api/company/attributes/{attributeType}/{companyId}
+Returns the Company attribute like Designation, department of company.
+Here attributeType value are designation, department
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+#### Request : GET /api/company/attributes/department/1
+#### Response:
+	{
+		"statusCode": 1,
+		"msg": "SUCCESS",
+		"attributes": [
+			{
+				"attributeType": "DEPARTMENT",
+				"attributeValue": "Human Resource",
+				"id": 1
+			},
+			{
+				"attributeType": "DEPARTMENT",
+				"attributeValue": "Research and Developement",
+				"id": 2
+			},
+			{
+				"attributeType": "DEPARTMENT",
+				"attributeValue": "Design",
+				"id": 3
+			}
+		]
 	}
