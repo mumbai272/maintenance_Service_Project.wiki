@@ -76,6 +76,33 @@ This API is for user registration. Users are not activated until admin approves 
 	  "statusCode": 1,
 	  "msg": "User registration is successful",
 	}
+
+### Add user API
+This API is to add user. New user will get the email from system with credential details. Users are not activated until user logs in and update there profile. 
+#### Request:Post: /api/user
+	{
+		"name": "vinayak4",
+		"phoneno": "9742025792",
+		"emailId": "vinayak.s.mumbai+4@gmail.com",
+		"companyId": 1,
+		"roleTypeId": 3,
+		"employment": {
+			"designation": 6,
+			"department": 2,
+			"hourRate": 1000,
+			"joiningDay": "2016-06-01"
+		}
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "User creation is successful"
+	}
 ### GET: /api/user?status=r&companyId=xxx&fetchAddress=true
 This API is get users list for company. Status is optional field, by default it is gets active user.
 Possible value for the status are a,r,d and n.
