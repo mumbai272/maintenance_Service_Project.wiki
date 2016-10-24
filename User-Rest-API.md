@@ -132,3 +132,4 @@ This Api returns the user credentials for user through email.
 	  "statusCode": 1,
 	  "msg": "New password is sent to yout emailId successful"
 	}
+
