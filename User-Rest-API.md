@@ -1,8 +1,8 @@
 ## User Rest API
 
-### Post: /api/user/register
+### User Registration API
 This API is for user registration. Users are not activated until admin approves the registration. 
-#### Request:
+#### Request: Post /api/user/register
 	{
 		"userName":"admin123",
 		"password":"password123",
@@ -25,7 +25,7 @@ This API is for user registration. Users are not activated until admin approves 
 
 ### Add user API
 This API is to add user. New user will get the email from system with credential details. Users are not activated until user logs in and update there profile. 
-#### Request:Post: /api/user
+#### Request:Post /api/user
 	{
 		"name": "vinayak4",
 		"phoneno": "9742025792",
@@ -49,10 +49,10 @@ This API is to add user. New user will get the email from system with credential
 	  "statusCode": 1,
 	  "msg": "User creation is successful"
 	}
-### GET: /api/user?status=r&companyId=xxx&fetchAddress=true
+### Get Users
 This API is get users list for company. Status is optional field, by default it is gets active user.
 Possible value for the status are a,r,d and n.
-#### Request: /api/user?status=r&companyId=1&fetchAddress=true
+#### Request: GET /api/user?status=r&companyId=1&fetchAddress=true
 
 #### Header
     Content-Type : For sending the json data pass application/json   
@@ -92,9 +92,9 @@ Possible value for the status are a,r,d and n.
 				}
 			]
 		}
-### UPDATE: /api/user/approve
+### Approve User
 This API is allows the admin user to approve the user registration request.
-#### Request: 
+#### Request: UPDATE /api/user/approve
 	{
 		"userId":1,
 		"roleTypeId":1,
@@ -113,7 +113,7 @@ This API is allows the admin user to approve the user registration request.
 ### Forgot password
 This Api returns the user credentials for user through email.
  
-#### Request: POST: /api/user/forgotPassword
+#### Request: POST /api/user/forgotPassword
 	{
 		"emailId":"vinayak.s.mumbai+4@gmail.com",
 		"phoneno":"9742025792"
