@@ -1,4 +1,9 @@
-## User Rest API
+### User Rest API
+* [User Registration API](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#user-registration-api)
+* [Add User API](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#add-user-api)
+* [Get Users](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#get-users)
+* [Approve User](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#approve-user)
+* [Forgot password](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#forgot-password)
 
 ### User Registration API
 This API is for user registration. Users are not activated until admin approves the registration. 
