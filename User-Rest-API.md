@@ -132,4 +132,52 @@ This Api returns the user credentials for user through email.
 	  "statusCode": 1,
 	  "msg": "New password is sent to yout emailId successful"
 	}
+### Update user profile
+This Api updates the user profile, it includes updating user details, address details and employment details. only mandatory field is userId. API will update the data if passed. Only admin can update companyid of user.
+#### Request: PUT /api/user
+	{
+		"user": {
+			"userId": 8,
+			"userName": "amit123",
+			"firstName": "Amit",
+			"middleName": "s",
+			"lastName": "Mumbai",
+			"phoneno": "",
+			"roleId": 3,
+			"gender": "M",
+			"emailId": null,
+			"companyId": null
+		},
+		"address": {
+			"addressDesc": "Residential Address",
+			"street1": "no 29 SVS",
+			"street2": "KSL-II stage",
+			"street3": "vijaynagar",
+			"country": "India",
+			"state": "Karnataka",
+			"city": "Bangalore",
+			"location": "vijaynagar",
+			"zipCode": "560021",
+			"phoneNo": null,
+			"mobileNo": "9448123456",
+			"faxNo": "080-3111111111",
+			"website": null,
+			"mailId": null
+		},
+		"employment": {
+			"designation": 6,
+			"department": 2,
+			"hourRate": 1000,
+			"joiningDay": "2016-06-01"
+		}
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
 
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "User profile update is successful"
+	}
