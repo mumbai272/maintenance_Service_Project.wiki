@@ -238,8 +238,47 @@ Example : api/machine/machineSpare?companyId=1
 	  "statusCode": 1,
 	  "msg": "Successfully created",
 	}
-### GET api/asset?status=xxx
+
+
+### Update Asset
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json
+#### Request: PUT: /api/asset
+	{ 
+			"assetId":8,
+			"companyId":1,
+			"clientId":2,
+			"machineTypeId":1,
+			"machineMakeId":2,
+			"machineModelId":1,
+			"assetNo":"1",
+			"assetDescription":"Wooden Driller",
+			"manifactureSLNo":null,
+			"instSLNo":"INSTNo-01",
+			"dataOfMfg":"",
+			"installDate":"1990-06-01",
+			"assetUsage":20,    
+			"assetImage":"",    
+			"location":"Mysore",    
+			"purchaseCost":10,    
+			"isWarranty":"T",    
+			"warrantyStartDate":"1990-06-01",
+			"warrantyEndDate":"1994-02-01",
+			"isActive":"T",    
+			"status":"A"
+		}
+#### Response
+	{
+	  "statusCode": 1,
+	  "msg": "Successfully Updated"
+	}
+
+### Get Asset API
 Get the Asset for logged in user base on the role. If Logged in user role is admin it gets all the assets of its client. If logged in user is client it will gets the asset of his company.
+#### URL: GET api/asset?status=xxx
 #### Request Parameter
     status: pass the required status like, A,D by default this api get the Active Assets
 #### Header
