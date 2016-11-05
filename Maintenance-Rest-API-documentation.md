@@ -226,6 +226,29 @@ Example : POST api/machine/machineMake
       "msg": "Successfully created"
      }	
 
+### Update machine attributes
+#### API: PUT /api/machine
+Updates the the details about the machinmade, machinetype, machinemodel, machineSpare for company. companyId and machineId are mandatory fields.
+
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+#### Request:
+	{
+		  "companyId": 1,
+		  "machineId":15,
+		  "machineName": "DELL",
+		  "type": "MACHINEMAKE",
+		  "description": "Dell laptop"
+		  
+	}
+#### Response:
+    {
+      "statusCode": 1,
+      "msg": "Successfully updated"
+     }	
+
 ## Asset Rest API
 
 ### Post: /api/asset
