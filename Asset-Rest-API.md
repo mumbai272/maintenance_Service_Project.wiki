@@ -140,3 +140,18 @@ Get the Asset for logged in user base on the role. If Logged in user role is adm
 		  }
 		]
 	  }
+### Delete Asset API
+Delete the Assets.
+#### URL: DELETE api/asset/{assetId}
+#### Parameter
+    assetId: pass the required assetId that needs to be deleted.
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+	
+#### Response
+    {
+      "statusCode": 1,
+      "msg": "Successfully deleted"
+     }
