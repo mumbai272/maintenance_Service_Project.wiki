@@ -4,9 +4,9 @@
 * [Get Users](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#get-users)
 * [Approve User](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#approve-user)
 * [Reject User](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#reject-user)
-* [Forgot password](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#forgot-password)
-* [Update user profile](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#update-user-profile)
-
+* [Forgot Password](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#forgot-password)
+* [Update User profile](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#update-user-profile)
+* [Delete User](https://github.com/mumbai272/maintenance_Service_Project/wiki/User-Rest-API#delete-user)
 ### User Registration API
 This API is for user registration. Users are not activated until admin approves the registration. 
 #### Request: Post /api/user/register
