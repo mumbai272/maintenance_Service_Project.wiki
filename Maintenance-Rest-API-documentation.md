@@ -201,7 +201,30 @@ Example : api/machine/machineSpare?companyId=1
 		}
 	  ]
 	}
+### Create machine attributes
+#### API: POST /api/machine/{type}
+Create the the details about the machinmade, machinetype, machinemodel, machineSpare for company.
 
+    type : machinemake |machinetype |machinemodel|machineSpare
+
+Example : POST api/machine/machineMake
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+#### Request:
+    {
+      "companyId": 1,
+      "machineName": "DELL",
+      "type": "MACHINEMAKE",
+      "description": "Dell company product",
+      "rate": null      
+    }
+#### Response:
+    {
+      "statusCode": 1,
+      "msg": "Successfully created"
+     }	
 
 ## Asset Rest API
 
