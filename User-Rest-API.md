@@ -200,3 +200,17 @@ This Api updates the user profile, it includes updating user details, address de
 	  "statusCode": 1,
 	  "msg": "User profile update is successful"
 	}
+### Delete User
+This Api delete user. only admin can delete all the user.Client admin can delete user
+ 
+#### Request: Delete /api/user/{userId}
+	pass the userId as path param to delete the user.
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    Accept : For getting the json data pass application/json 
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "User delete successful"
+	}
