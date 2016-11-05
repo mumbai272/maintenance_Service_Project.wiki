@@ -1,0 +1,142 @@
+## Asset Rest API
+
+### Post: /api/asset
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+#### Request:	
+	{ 
+		"companyId":1,
+		"clientId":2,
+		"machineType":1,
+		"machineMake":2,
+		"machineModel":1,
+		"assetNo":"1",
+		"assetDescription":"Driller",
+		"manifactureSLNo":"sl-02",
+		"instSLNo":"INSTNo-01",
+		"dataOfMfg":"1990-02-01",
+		"installDate":"1990-06-01",
+		"assetUsage":20,    
+		"assetImage":"",    
+		"location":"Bangalore",    
+		"purchaseCost":10000,    
+		"isWarranty":"T",    
+		"warrantyStartDate":"1990-06-01",
+		"warrantyEndDate":"1994-02-01",
+		"isActive":"T",    
+		"status":"Active"
+	}
+#### Response
+	{
+	  "statusCode": 1,
+	  "msg": "Successfully created",
+	}
+
+
+### Update Asset
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json
+#### Request: PUT: /api/asset
+	{ 
+			"assetId":8,
+			"companyId":1,
+			"clientId":2,
+			"machineTypeId":1,
+			"machineMakeId":2,
+			"machineModelId":1,
+			"assetNo":"1",
+			"assetDescription":"Wooden Driller",
+			"manifactureSLNo":null,
+			"instSLNo":"INSTNo-01",
+			"dataOfMfg":"",
+			"installDate":"1990-06-01",
+			"assetUsage":20,    
+			"assetImage":"",    
+			"location":"Mysore",    
+			"purchaseCost":10,    
+			"isWarranty":"T",    
+			"warrantyStartDate":"1990-06-01",
+			"warrantyEndDate":"1994-02-01",
+			"isActive":"T",    
+			"status":"A"
+		}
+#### Response
+	{
+	  "statusCode": 1,
+	  "msg": "Successfully Updated"
+	}
+
+### Get Asset API
+Get the Asset for logged in user base on the role. If Logged in user role is admin it gets all the assets of its client. If logged in user is client it will gets the asset of his company.
+#### URL: GET api/asset?status=xxx
+#### Request Parameter
+    status: pass the required status like, A,D by default this api get the Active Assets
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+	
+#### Response
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "assets": [
+		  {
+			"companyId": 1,
+			"clientId": 3,
+			"machineType": {
+			  "companyId": 1,
+			  "machineId": 1,
+			  "machineName": "SERVER",
+			  "type": null,
+			  "description": "Server machines",
+			  "rate": null
+			},
+			"machineMake": {
+			  "companyId": 1,
+			  "machineId": 2,
+			  "machineName": "DELL",
+			  "type": null,
+			  "description": "",
+			  "rate": null
+			},
+			"machineModel": {
+			  "companyId": 1,
+			  "machineId": 1,
+			  "machineName": "HPSLIM",
+			  "type": null,
+			  "description": "HP SLIM MODEL",
+			  "rate": null
+			},
+			"assetNo": "1",
+			"assetDescription": "wood cutter",
+			"manifactureSLNo": "sl-02",
+			"instSLNo": "INSTNo-01",
+			"dataOfMfg": "1990-02-01",
+			"installDate": "1990-06-01",
+			"uomId": null,
+			"timeUnit": null,
+			"assetUsage": 20,
+			"assetImage": "",
+			"location": "Bangalore",
+			"purchaseCost": 10000,
+			"isWarranty": "T",
+			"warrantyStartDate": "1990-06-01",
+			"warrantyEndDate": "1994-02-01",
+			"rating": null,
+			"isActive": null,
+			"status": "A",
+			"entryBy": null,
+			"entryDate": null,
+			"modifiedBy": null,
+			"modifiedDate": null,
+			"authenticatedBy": null,
+			"authenticateDate": null
+		  }
+		]
+	  }
