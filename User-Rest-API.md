@@ -116,6 +116,23 @@ This API is allows the admin user to approve the user registration request.
 	  "msg": "User approval is successful",
 	}
 
+### Reject User
+This API is allows the admin user to approve the user registration request.
+#### Request: POST /api/user/reject
+	{  
+	  "userId":2,
+	  "rejectionReason":"invlid email id"
+	}}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json 
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "User rejected is successful"
+	}
+
 ### Forgot password
 This Api returns the user credentials for user through email.
  
