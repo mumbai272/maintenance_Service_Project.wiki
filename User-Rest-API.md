@@ -117,12 +117,12 @@ This API is allows the admin user to approve the user registration request.
 	}
 
 ### Reject User
-This API is allows the admin user to approve the user registration request.
+This API is allows the admin user to REJECT the user registration request.
 #### Request: POST /api/user/reject
 	{  
 	  "userId":2,
 	  "rejectionReason":"invlid email id"
-	}}
+	}
 #### Header
     Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
