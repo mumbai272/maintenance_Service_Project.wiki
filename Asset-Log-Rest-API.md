@@ -40,16 +40,17 @@ This API is to get the logged ticket for asset. You can filter the result by pas
 	  "msg": "SUCCESS",
 	  "assetLogs": [
 		{
+		  "logId": 1,
 		  "companyId": 1,
 		  "clientId": 2,
 		  "assetId": 1,
-		  "logCreatedDate": 1464739200000,
+		  "logCreatedDate": "01/06/2016 05:30:00",
 		  "maintainanceType": "Planned",
 		  "assetProblem": "battery is not working",
 		  "criticality": "MEDIUM",
 		  "logThrough": "APP",
 		  "comments": "battery is not charing and it looks like it is dead",
-		  "status": "New"
+		  "status": "INPROGRESS"
 		}
 	  ]
 	}
