@@ -60,7 +60,7 @@ This API is to add user. New user will get the email from system with credential
 ### Get Users
 This API is get users list for company. Status is optional field, by default it is gets active user.
 Possible value for the status are a,r,d and n.
-#### Request: GET /api/user?status=r&companyId=1&fetchAddress=true
+#### Request: GET /api/user?status=r&companyId=1&fetchAddress=true&role=3
 
 #### Header
     Content-Type : For sending the json data pass application/json   
@@ -71,6 +71,7 @@ Possible value for the status are a,r,d and n.
     status: It optional field. If not passed by default it will fetch active(a) user. Possible values a,r,d and n.
     companyId: To get the user belongs to passed company
     fetchAddress: It is boolean value true/ false. if true it will return address details along with user details.
+    role: returns the user with passed role. only admin can filter by the role.
 #### Response
 	{
 		"statusCode": 1,
