@@ -13,51 +13,63 @@ Return the company data for passed company id and client id.
 	{
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
-	  "companys": [
+	  "companys": [		
 		{
 		  "companyId": 1,
-		  "clientId": 5,
-		  "clientName": "Amazon",
-		  "description": "amazon test",
+		  "clientId": 4,
+		  "clientName": "INTC",
+		  "description": "Intel",
+		  "tinNo": null,
+		  "cstNo": null,
+		  "serviceTaxNO": null,
+		  "eccNo": null,
+		  "cinNo": null,
+		  "panNo": null,
 		  "address": {
-			"addressId": 17,
-			"addressDesc": "Amazon OFFICE",
+			"addressId": 9,
+			"addressDesc": "nous OFFICE",
 			"street1": "no 29 SVS",
 			"street2": "KSL-II stage",
-			"street3": "vijaynagar",
+			"street3": "HSR layout",
 			"country": "India",
 			"state": "Karnataka",
 			"city": "Bangalore",
-			"location": "vijaynagar",
+			"location": "HSR Layout",
 			"zipCode": "560021",
 			"phoneNo": null,
 			"mobileNo": "9448123456",
 			"faxNo": "080-3111111111",
-			"website": "test3.org",
-			"mailId": "test5@test.com"
+			"website": "",
+			"mailId": "test@test.com"
 		  }
 		},
 		{
 		  "companyId": 1,
-		  "clientId": 2,
-		  "clientName": "TRO",
-		  "description": "Trolion",
+		  "clientId": 9,
+		  "clientName": "Nous info",
+		  "description": "software company",
+		  "tinNo": "1234565tin12",
+		  "cstNo": "asf379450",
+		  "serviceTaxNO": "serv-9938",
+		  "eccNo": "eccNo2456789",
+		  "cinNo": "cin007123",
+		  "panNo": "Bnopm3456B",
 		  "address": {
-			"addressId": 14,
-			"addressDesc": "Trolion OFFICE",
+			"addressId": 11,
+			"addressDesc": "nous OFFICE",
 			"street1": "no 29 SVS",
 			"street2": "KSL-II stage",
-			"street3": "Hebbal",
+			"street3": "HSR layout",
 			"country": "India",
 			"state": "Karnataka",
 			"city": "Bangalore",
-			"location": "Hebbal",
+			"location": "HSR Layout",
 			"zipCode": "560021",
 			"phoneNo": null,
-			"mobileNo": "9448123956",
+			"mobileNo": "9448123456",
 			"faxNo": "080-3111111111",
-			"website": "test.rg",
-			"mailId": "test1@test.com"
+			"website": "",
+			"mailId": "test@test.com"
 		  }
 		}
 	  ]
@@ -74,17 +86,23 @@ Create new client company data into system for passed company Id(admin companyId
 #### Request:
 	{
 		"companyId": 1,
-		"clientName": "Amazon",
-		"description": "amazon test",
+		"clientName": "Nous info",
+		"description": "software company",
+		 "tinNo": "1234565tin12",
+		  "cstNo": "asf379450",
+		  "serviceTaxNO": "serv-9938",
+		  "eccNo": "eccNo2456789",
+		  "cinNo": "cin007123",
+		  "panNo": "Bnopm3456B",
 		"address": {
-			"addressDesc": "Amazon OFFICE",
+			"addressDesc": "nous OFFICE",
 			"street1": "no 29 SVS",
 			"street2": "KSL-II stage",
-			"street3": "vijaynagar",
+			"street3": "HSR layout",
 			"country": "India",
 			"state": "Karnataka",
 			"city": "Bangalore",
-			"location": "vijaynagar",
+			"location": "HSR Layout",
 			"zipCode": "560021",
 			"phoneNo": null,
 			"mobileNo": "9448123456",
@@ -93,7 +111,6 @@ Create new client company data into system for passed company Id(admin companyId
 			"mailId": "test@test.com"
 		}
 	}
-
 #### Response:
 
 	{
