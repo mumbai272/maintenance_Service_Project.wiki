@@ -24,7 +24,7 @@ This API is for log ticket for asset.
 	  "msg": "User registration is successful",
 	}
 ### Get Asset Log Rest API
-This API is to get the logged ticket for asset. You can filter the result by passing the statu and clientId as query parm 
+This API is to get the logged ticket for asset. You can filter the result by passing the status and clientId as query parm 
 #### Request: GET /api/asset/logs?clientId=2&status=new 
 	status: it is optional and possible value are NEW,COMPLETE,CANCEL,INPROGRESS 
 	clientId: it is optional field just filter by the client Id.
@@ -51,6 +51,82 @@ This API is to get the logged ticket for asset. You can filter the result by pas
 		  "logThrough": "APP",
 		  "comments": "battery is not charing and it looks like it is dead",
 		  "status": "INPROGRESS"
+		}
+	  ]
+	}
+### Assign Asset Log
+This API is for Assign logged ticket to service engineer. 
+#### Request: Post api/asset/logs/assign
+	{
+		"logId":1,
+		"assignedTo":1,
+		"expServiceDateTime":"2016-11-07",
+		"workType":"breakdown",
+		"plannedHours":8
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
+### Get Assigned Asset Log Rest API
+This API is to get the assigned logged ticket for asset to logged in service engineer.
+#### Request: GET /api/asset/logs/assign 
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "assetLogs": [
+		{
+		  "log": {
+			"logId": 1,
+			"companyId": 1,
+			"clientId": 2,
+			"assetId": 1,
+			"logCreatedDate": null,
+			"maintainanceType": null,
+			"assetProblem": "battery is not working",
+			"criticality": "MEDIUM",
+			"logThrough": "APP",
+			"comments": "battery is not charing and it looks like it is dead",
+			"status": "INPROGRESS"
+		  },
+		  "assignId": 1,
+		  "assignedTo": 3,
+		  "expServiceDateTime": 1478476800000,
+		  "workType": "breakdown",
+		  "plannedHours": 8
+		},
+		{
+		  "log": {
+			"logId": 1,
+			"companyId": 1,
+			"clientId": 2,
+			"assetId": 1,
+			"logCreatedDate": null,
+			"maintainanceType": null,
+			"assetProblem": "battery is not working",
+			"criticality": "MEDIUM",
+			"logThrough": "APP",
+			"comments": "battery is not charing and it looks like it is dead",
+			"status": "INPROGRESS"
+		  },
+		  "assignId": 2,
+		  "assignedTo": 3,
+		  "expServiceDateTime": 1478476800000,
+		  "workType": "Sales",
+		  "plannedHours": 8
 		}
 	  ]
 	}
