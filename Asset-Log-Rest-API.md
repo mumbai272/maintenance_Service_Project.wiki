@@ -130,3 +130,22 @@ This API is to get the assigned logged ticket for asset to logged in service eng
 		}
 	  ]
 	}
+
+### Start or end Assigned Asset Log Rest API
+This API is to Start and end the assigned ticket for asset for logged in service engineer.
+#### Request: PUT /api/asset/logs/assign/{assignId}/{action}/{location}
+Example: /api/asset/logs/assign/1/end/hsrLayout
+
+	assignId: assigedid of ticket.
+        action: start|end only these value need to be passed
+        location: get location from GPS.
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "Job Successfully ended"
+	}
