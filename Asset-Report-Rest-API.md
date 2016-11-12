@@ -281,8 +281,8 @@ This API is to delete the Report spare for passed spareId.
 This API is for updating the Report spare.
 #### Request: PUT /api/assetlog/report
 		spareId : is mandatory
-{       
-       "spareId":2,
+       {       
+                "spareId":2,
 		"reportId": 1,
 		"spareNo":3,
 		"spaceName":"Scru",
@@ -293,7 +293,7 @@ This API is for updating the Report spare.
 		"dcNo":"dc-1",
 		"dcdateTime":"24/11/2016 12:30:00"
 		
-}
+       }
 #### Header
     Content-Type : For sending the json data pass application/json   
     token : Get token value on successful login, pass that.
