@@ -17,14 +17,15 @@ This API is for Creating cliam expenses.
 #### Response:
 	{
 	  "statusCode": 1,
-	  "msg": "SUCCESS"
-	}
+	  "msg": "SUCCESS",
+	  "id": 2
+    }
 	
 ### Claim conveyance expense
 This API is to Claim conveyance expense.  
 #### Request: Post /api/claim/conveyance/expense
 	{
-		"claimId":1,
+		"claimId":2,
 		"expenseDate":"2016-10-01",
 		"travelFrom":"Kudlu Gate",
 		"travelTo":"HSR layout",
@@ -39,7 +40,8 @@ This API is to Claim conveyance expense.
 #### Response:
 	{
 	  "statusCode": 1,
-	  "msg": "SUCCESS"
+	  "msg": "SUCCESS",
+	  "id": 2
 	}
 	
 ### claim business development expense
@@ -62,7 +64,8 @@ This API is to claim business development expense.
 #### Response:
 	{
 	  "statusCode": 1,
-	  "msg": "SUCCESS"
+	  "msg": "SUCCESS",
+	  "id": 2
 	}
 	
 ### claim miscellaneous expense
@@ -84,5 +87,6 @@ This API is to claim miscellaneous development expense.
 #### Response:
 	{
 	  "statusCode": 1,
-	  "msg": "SUCCESS"
+	  "msg": "SUCCESS",
+	  "id": 4
 	}
