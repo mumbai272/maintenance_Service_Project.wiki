@@ -102,7 +102,7 @@ This API is for updating the Report.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
-### Create Asset Report
+### Create Asset Report log
 This API is for Creating Report logs.
 #### Request: Post /api/assetlog/report/log
 	{
@@ -127,7 +127,7 @@ This API is for Creating Report logs.
 	  "msg": "SUCCESS"
 	}
 	
-### Get Asset Report Rest API
+### Get Asset Report log Rest API
 This API is to get the Report log for logid.  
 #### Request: GET /api/assetlog/report/{logId} 	
 	
@@ -155,7 +155,7 @@ This API is to get the Report log for logid.
 		  ]
 	}
 	
-### Delete Asset Report Rest API
+### Delete Asset Report log Rest API
 This API is to delete the Report for logged ticket.  
 #### Request: DELETE /api/assetlog/report/{logId} 	
 	
@@ -169,7 +169,7 @@ This API is to delete the Report for logged ticket.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
-### Update Asset Report API
+### Update Asset Report log API
 This API is for updating the Report log.
 #### Request: PUT /api/assetlog/report
 		reportId : is mandatory
