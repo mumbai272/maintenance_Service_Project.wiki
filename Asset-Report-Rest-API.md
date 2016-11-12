@@ -157,7 +157,7 @@ This API is to get the Report log for logid.
 	
 ### Delete Asset Report log Rest API
 This API is to delete the Report for logged ticket.  
-#### Request: DELETE /api/assetlog/report/{logId} 	
+#### Request: DELETE /api/assetlog/report/{logId}/{serviceEnginnerId}	
 	
 #### Header
     Content-Type : For sending the json data pass application/json   
