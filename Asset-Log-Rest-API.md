@@ -60,7 +60,7 @@ This API is for Assign logged ticket to service engineer.
 	{
 		"logId":1,
 		"assignedTo":1,
-		"expServiceDateTime":"2016-11-07",
+		"expServiceDateTime":"24/11/2016 12:30:00",
 		"workType":"breakdown",
 		"plannedHours":8
 	}
