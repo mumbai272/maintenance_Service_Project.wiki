@@ -102,3 +102,95 @@ This API is for updating the Report.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
+### Create Asset Report
+This API is for Creating Report logs.
+#### Request: Post /api/assetlog/report/log
+	{
+		"reportId": 1,
+		"serviceEngineer":3,
+		"dateTime":"24/11/2016 12:30:00",
+		"timeIn":"24/11/2016 12:30:00",
+		"timeOut":"24/11/2016 15:30:00",
+		"travelTime":"02:30:30",
+		"status":"A",
+		"reason":"",
+		"actionToTake":null
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS"
+	}
+	
+### Get Asset Report Rest API
+This API is to get the Report log for logid.  
+#### Request: GET /api/assetlog/report/{logId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+		  "statusCode": 1,
+		  "msg": "SUCCESS",
+		  "reportLog": [
+			{
+			  "reportId": 1,
+			  "serviceEngineer": 3,
+			  "dateTime": "24/11/2016 12:30:00",
+			  "timeIn": "24/11/2016 12:30:00",
+			  "timeOut": "24/11/2016 03:30:00",
+			  "travelTime": "02:30:20",
+			  "status": "A",
+			  "reason": "Testing update",
+			  "actionToTake": null
+			}
+		  ]
+	}
+	
+### Delete Asset Report Rest API
+This API is to delete the Report for logged ticket.  
+#### Request: DELETE /api/assetlog/report/{logId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
+### Update Asset Report API
+This API is for updating the Report log.
+#### Request: PUT /api/assetlog/report
+		reportId : is mandatory
+	{
+		"reportId": 1,
+		"serviceEngineer":3,
+		"dateTime":"24/11/2016 12:30:00",
+		"timeIn":"24/11/2016 12:30:00",
+		"timeOut":"24/11/2016 15:30:00",
+		"travelTime":"02:30:30",
+		"status":"A",
+		"reason":"",
+		"actionToTake":null
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
