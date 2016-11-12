@@ -194,3 +194,113 @@ This API is for updating the Report log.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
+### Create Report Spare
+This API is for Creating Report spare. Add the spare for the report.
+#### Request: Post /api/assetlog/report/spare
+	{
+		"reportId": 1,
+		"spareNo":3,
+		"spaceName":"Scru",
+		"chargeble": "F",
+		"rate":100.0,		
+		"quantity":10,
+		"otherAmout":100,
+		"dcNo":"dc-1",
+		"dcdateTime":"24/11/2016 12:30:00"		
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS"
+	}
+	
+### Get Report spare Rest API
+This API is to get the all Spare used while fixing the logged ticket for logid.  
+#### Request: GET /api/assetlog/report/spare/{logId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "spares": [
+		{
+		  "spareId": 2,
+		  "reportId": 1,
+		  "spareNo": 3,
+		  "spaceName": "Scru",
+		  "chargeble": "F",
+		  "rate": 100,
+		  "quantity": 11,
+		  "amount": 1100,
+		  "otherAmout": 100,
+		  "dcNo": "dc-1",
+		  "dcdateTime": "24/11/2016 12:30:00"
+		},
+		{
+		  "spareId": 3,
+		  "reportId": 1,
+		  "spareNo": 2,
+		  "spaceName": "HD",
+		  "chargeble": "F",
+		  "rate": 100,
+		  "quantity": 10,
+		  "amount": 1000,
+		  "otherAmout": 100,
+		  "dcNo": "dc-1",
+		  "dcdateTime": "24/11/2016 12:30:00"
+		}
+	  ],
+	  "spareTotal": 2300
+	}
+	
+### Delete Report spare Rest API
+This API is to delete the Report spare for passed spareId.  
+#### Request: DELETE /api/assetlog/report/spare/{spareId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
+### Update Report spare API
+This API is for updating the Report spare.
+#### Request: PUT /api/assetlog/report
+		spareId : is mandatory
+{       
+       "spareId":2,
+		"reportId": 1,
+		"spareNo":3,
+		"spaceName":"Scru",
+		"chargeble": "F",
+		"rate":100.0,		
+		"quantity":11,
+		"otherAmout":100,
+		"dcNo":"dc-1",
+		"dcdateTime":"24/11/2016 12:30:00"
+		
+}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
