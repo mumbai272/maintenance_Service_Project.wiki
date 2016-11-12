@@ -1,0 +1,104 @@
+### Create Asset Report
+This API is for Creating Report
+#### Request: Post /api/assetlog/report
+	{
+		"companyId":1,
+		"clientId":2
+		"reportNo":"report_1"
+		"logId":1,
+		"contactPerson":"Chethan",
+		"warranty":"T",
+		"chargeble":"F",
+		"problemAttened":"Dhoutdown issue",
+		"serviceDetails":"Battery not working",
+		"serEngRemarks": "need to replace battery",
+		"fallowUpAction":"Contact sales team for new battery",
+		"clientFallowUpAction":null,
+		"clientRemarks":"",
+		"clinetSign":""
+	}
+
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS"
+	}
+	
+### Get Asset Report Rest API
+This API is to get the Report for logged ticket.  
+#### Request: GET /api/assetlog/report/{logId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "assetReport": {
+		"reportId": 1,
+		"reportNo": "report-1",
+		"logId": 1,
+		"reportedDateTime": "24/11/2016 12:30:00",
+		"contactPerson": "Chethan",
+		"warranty": "T",
+		"chargeble": "F",
+		"problemAttened": "shoutdown issue",
+		"serviceDetails": "Battery not working",
+		"serEngRemarks": "need to replace battery",
+		"fallowUpAction": "Contact sales team for new battery",
+		"clientFallowUpAction": null,
+		"clientRemarks": "",
+		"status": "A"
+	  }
+	}
+	
+### Delete Asset Report Rest API
+This API is to delete the Report for logged ticket.  
+#### Request: DELETE /api/assetlog/report/{logId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
+### Update Asset Report API
+This API is for updating the Report.
+#### Request: PUT /api/assetlog/report
+		reportId : is mandatory
+	{
+		"reportId":1,
+	    "reportNo":"report-1",
+		"contactPerson":"Chethan",
+		"reportedDateTime":"24/11/2016 12:30:00",
+		"warranty":"T",
+		"chargeble":"F",
+		"problemAttened":"shoutdown issue",
+		"serviceDetails":"Battery not working",
+		"serEngRemarks": "need to replace battery",
+		"fallowUpAction":"Contact sales team for new battery",
+		"clientFallowUpAction":null,
+		"clientRemarks":""
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
