@@ -304,3 +304,115 @@ This API is for updating the Report spare.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
+### Create Report Charges
+This API is for Creating Report chareges.
+#### Request: Post /api/assetlog/report/charges
+	{
+		"reportId": 1,
+		"invoiceNo":"invoice-1",
+		"invoiceDate":"13/11/2016 01:30:00",
+		"serviceCharges":200,
+		"offHourCharges":20,
+		"hoidayCharges":20,
+		"toFroCharges":50,
+		"totalCharges":10,
+		"taxType":"service tax",
+		"taxPercentage":10,
+		"taxAmount":"30",
+		"spareAmount":1200,
+		"spareTaxType":"spare tax",
+		"spareTaxPercentage":5,
+		"spareTaxAmount":60,
+		"grandTotal":1590
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS"
+	}
+	
+### Get Report Charges Rest API
+This API is to get the Charges for report.  
+#### Request: GET /api/assetlog/report/charges/{reportId}
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "reportCharge": {
+		"reportId": 1,
+		"invoiceNo": "bill-001",
+		"invoiceDate": "13/11/2016 02:30:00",
+		"serviceCharges": 200,
+		"offHourCharges": 20,
+		"hoidayCharges": 20,
+		"toFroCharges": 50,
+		"totalCharges": 10,
+		"taxType": "service tax",
+		"taxPercentage": 10,
+		"taxAmount": 30,
+		"spareAmount": 1200,
+		"spareTaxType": "spare tax",
+		"spareTaxPercentage": 5,
+		"spareTaxAmount": 60,
+		"grandTotal": 1590
+	  }
+	}
+	
+### Delete Report Charges Rest API
+This API is to delete the Report Charges for passed reportId.  
+#### Request: DELETE /api/assetlog/report/charges/{reportId} 	
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
+### Update Report Charges API
+This API is for updating the Report Charges.
+#### Request: PUT /api/assetlog/report/charges
+	reportId : is mandatory
+		
+	{
+		"reportId": 1,
+		"invoiceNo":"invoice-1",
+		"invoiceDate":"13/11/2016 01:30:00",
+		"serviceCharges":200,
+		"offHourCharges":20,
+		"hoidayCharges":20,
+		"toFroCharges":50,
+		"totalCharges":10,
+		"taxType":"service tax",
+		"taxPercentage":10,
+		"taxAmount":"30",
+		"spareAmount":1200,
+		"spareTaxType":"spare tax",
+		"spareTaxPercentage":5,
+		"spareTaxAmount":60,
+		"grandTotal":1590
+	}
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	}
