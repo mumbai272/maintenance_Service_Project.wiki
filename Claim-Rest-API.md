@@ -20,9 +20,26 @@ This API is for Creating cliam expenses.
 	  "msg": "SUCCESS",
 	  "id": 2
     }
+
+### DELETE claim
+This API is for Creating cliam expenses.
+#### Request: DELETE/api/claim/form
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+        }
+
+
 	
 ### GET All claims
-This API is for getting the applied cliam expenses.
+This API is for getting the applied claim expenses.
 #### Request: Post /api/claim
 	
 #### Header
@@ -76,7 +93,7 @@ This API is for getting the applied cliam expenses.
 	  ]
 	}
 ### GET claims details
-This API is for getting the deatails of cliam expenses.
+This API is for getting the details of claim expenses.
 #### Request: Post /api/claim/{claimId}
 	
 #### Header
@@ -164,10 +181,23 @@ This API is to Claim conveyance expense.
 	  "msg": "SUCCESS",
 	  "id": 2
 	}
+### DELETE conveyance expenses
+This API is for delete conveyance expenses claim.
+#### Request: DELETE /api/claim/conveyance/expense/{expenseId}
 	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+        }	
 ### claim business development expense
 This API is to claim business development expense.  
-#### Request: Post /api/claim/conveyance/expense
+#### Request: Post /api/claim/business/development/expense
     {
 		"claimId":1,
 		"expenseDate":"2016-10-01",
@@ -188,7 +218,20 @@ This API is to claim business development expense.
 	  "msg": "SUCCESS",
 	  "id": 2
 	}
+### DELETE business development expenses
+This API is for delete business development expenses
+#### Request: DELETE /api/claim/business/development/expense/{expenseId}
 	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+        }	
 ### claim miscellaneous expense
 This API is to claim miscellaneous development expense.  
 #### Request: Post /api/claim/misc/expense
@@ -210,4 +253,32 @@ This API is to claim miscellaneous development expense.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	  "id": 4
+	}
+### DELETE claim miscellaneous expense
+This API is for delete miscellaneous claim expenses.
+#### Request: DELETE /api/claim/misc/expense/{expenseId}
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+        }
+### Submit claim for Approval.
+This API is to submit the claim for admin approval  
+#### Request: PUT /api/claim/submit/{claimId}
+   
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
 	}
