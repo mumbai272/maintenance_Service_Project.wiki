@@ -74,6 +74,48 @@ This API is for Assign logged ticket to service engineer.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
+### Get Assigned task for Asset Log
+This API is to get the assigned logged ticket for asset to logged in service engineer.
+#### Request: GET /api/asset/logs/assign/{logId} 
+	
+#### Header
+    Content-Type : For sending the json data pass application/json   
+    token : Get token value on successful login, pass that.
+    Accept : For getting the json data pass application/json  
+
+#### Response:
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "assetLogs": [
+		{
+		  "log": null,
+		  "assignId": 1,
+		  "assignedTo": {
+			"userId": 3,
+			"userName": "vinayak.s.mumbai+4@gmail.com",
+			"name": "vinayak4"
+		  },
+		  "expServiceDateTime": "07/11/2016 05:30:00",
+		  "workType": "breakdown",
+		  "plannedHours": 8,
+		  "status": "NEW"
+		},
+		{
+		  "log": null,
+		  "assignId": 6,
+		  "assignedTo": {
+			"userId": 3,
+			"userName": "vinayak.s.mumbai+4@gmail.com",
+			"name": "vinayak4"
+		  },
+		  "expServiceDateTime": "24/11/2016 12:30:00",
+		  "workType": "Sale",
+		  "plannedHours": 2,
+		  "status": "NEW"
+		}
+	  ]
+	}
 ### Get Assigned Asset Log Rest API
 This API is to get the assigned logged ticket for asset to logged in service engineer.
 #### Request: GET /api/asset/logs/assign 
@@ -103,10 +145,15 @@ This API is to get the assigned logged ticket for asset to logged in service eng
 			"status": "INPROGRESS"
 		  },
 		  "assignId": 1,
-		  "assignedTo": 3,
-		  "expServiceDateTime": 1478476800000,
+		  "assignedTo": {
+			"userId": 3,
+			"userName": "vinayak.s.mumbai+4@gmail.com",
+			"name": "vinayak4"
+		  },
+		  "expServiceDateTime": "07/11/2016 05:30:00",
 		  "workType": "breakdown",
-		  "plannedHours": 8
+		  "plannedHours": 8,
+		  "status": "NEW"
 		},
 		{
 		  "log": {
@@ -122,11 +169,16 @@ This API is to get the assigned logged ticket for asset to logged in service eng
 			"comments": "battery is not charing and it looks like it is dead",
 			"status": "INPROGRESS"
 		  },
-		  "assignId": 2,
-		  "assignedTo": 3,
-		  "expServiceDateTime": 1478476800000,
-		  "workType": "Sales",
-		  "plannedHours": 8
+		  "assignId": 6,
+		  "assignedTo": {
+			"userId": 3,
+			"userName": "vinayak.s.mumbai+4@gmail.com",
+			"name": "vinayak4"
+		  },
+		  "expServiceDateTime": "24/11/2016 12:30:00",
+		  "workType": "Sale",
+		  "plannedHours": 2,
+		  "status": "NEW"
 		}
 	  ]
 	}
