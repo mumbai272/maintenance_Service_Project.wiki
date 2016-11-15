@@ -315,15 +315,11 @@ This API is for Creating Report chareges.
 		"offHourCharges":20,
 		"hoidayCharges":20,
 		"toFroCharges":50,
-		"totalCharges":10,
 		"taxType":"service tax",
 		"taxPercentage":10,
-		"taxAmount":"30",
 		"spareAmount":1200,
 		"spareTaxType":"spare tax",
-		"spareTaxPercentage":5,
-		"spareTaxAmount":60,
-		"grandTotal":1590
+		"spareTaxPercentage":5
 	}
 #### Header
     Content-Type : For sending the json data pass application/json   
@@ -396,15 +392,11 @@ This API is for updating the Report Charges.
 		"offHourCharges":20,
 		"hoidayCharges":20,
 		"toFroCharges":50,
-		"totalCharges":10,
 		"taxType":"service tax",
 		"taxPercentage":10,
-		"taxAmount":"30",
 		"spareAmount":1200,
 		"spareTaxType":"spare tax",
-		"spareTaxPercentage":5,
-		"spareTaxAmount":60,
-		"grandTotal":1590
+		"spareTaxPercentage":5
 	}
 #### Header
     Content-Type : For sending the json data pass application/json   
