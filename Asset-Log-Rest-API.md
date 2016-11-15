@@ -75,7 +75,7 @@ This API is for Assign logged ticket to service engineer.
 	  "msg": "SUCCESS",
 	}
 ### Get Assigned task for Asset Log
-This API is to get the assigned logged ticket for asset to logged in service engineer.
+This API is to get the assigned ticket for asset log for passed logID. 
 #### Request: GET /api/asset/logs/assign/{logId} 
 	
 #### Header
