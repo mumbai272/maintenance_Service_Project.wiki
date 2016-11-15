@@ -116,7 +116,7 @@ This API is to get the assigned ticket for asset log for passed logID.
 		}
 	  ]
 	}
-### Get Assigned Asset Log Rest API
+### Get Assigned Asset Log Rest API- don't user this
 This API is to get the assigned logged ticket for asset to logged in service engineer.
 #### Request: GET /api/asset/logs/assign 
 	
