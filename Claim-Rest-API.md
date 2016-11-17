@@ -282,3 +282,22 @@ This API is to submit the claim for admin approval
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
+## API: PUT /api/claim
+### ADMIN Approval Request
+	{
+		  "claimId": 2,
+		  "approvedAmount": 150
+	}
+### ACCOUNTANT: Finance approval Request:
+	{
+		  "claimId": 2,
+		  "advancePaid": null,
+		  "balanceAmount": null,
+		  "payDetails": null,
+		  "payAmount": null
+	 }
+### Response
+	{
+	  "statusCode": 1,
+	  "msg": "SUCCESS"
+	}
