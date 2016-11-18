@@ -471,3 +471,27 @@ This API is for updating the Report Charges.
 	  "statusCode": 1,
 	  "msg": "SUCCESS",
 	}
+## For genarating invoice or report(PDF)
+### API:/api/assetlog/report/1
+Pass the report ID as path param. Report generation is possible if report status is in READY state. 
+### Response
+{
+	  "statusCode": -1,
+	  "msg": "SUCCESS"
+	}
+IF status is other than DONE AND READY Status then response would be as below.
+	{
+	  "statusCode": -1,
+	  "msg": "Not Ready to generate invoice"
+	}
+IF status is in DONE Status then response would be as below.
+	{
+	  "statusCode": -1,
+	  "msg": "Already to invoice generated"
+	}
+	
+## For Downloading invoice or report(PDF)
+###API: /api/file/report/1
+Once report is in done state then u can download the invoice.
+### Response
+PDF file will be downloaded
