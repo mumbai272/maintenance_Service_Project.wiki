@@ -57,9 +57,72 @@ This API is to get the Report for logged ticket.
 		"clientFallowUpAction": null,
 		"clientRemarks": "",
 		"status": "A"
+	  },
+	  "reportLog": [
+		{
+		  "reportId": 1,
+		  "serviceEngineer": 3,
+		  "dateTime": "24/11/2016 12:30:00",
+		  "timeIn": "24/11/2016 12:30:00",
+		  "timeOut": "24/11/2016 03:30:00",
+		  "travelTime": "02:30:20",
+		  "status": "A",
+		  "reason": "Testing update",
+		  "actionToTake": null
+		}
+	  ],
+	  "spares": {
+		"statusCode": 1,
+		"msg": "SUCCESS",
+		"spares": [
+		  {
+			"spareId": 2,
+			"reportId": 1,
+			"spareNo": 3,
+			"spaceName": "Scru",
+			"chargeble": "F",
+			"rate": 100,
+			"quantity": 11,
+			"amount": 1100,
+			"otherAmout": 100,
+			"dcNo": "dc-1",
+			"dcdateTime": "24/11/2016 12:30:00"
+		  },
+		  {
+			"spareId": 3,
+			"reportId": 1,
+			"spareNo": 2,
+			"spaceName": "HD",
+			"chargeble": "F",
+			"rate": 100,
+			"quantity": 10,
+			"amount": 1000,
+			"otherAmout": 100,
+			"dcNo": "dc-1",
+			"dcdateTime": "24/11/2016 12:30:00"
+		  }
+		],
+		"spareTotal": 2300
+	  },
+	  "reportCharge": {
+		"reportId": 1,
+		"invoiceNo": "invoice-1",
+		"invoiceDate": "13/11/2016 01:30:00",
+		"serviceCharges": 200,
+		"offHourCharges": 20,
+		"hoidayCharges": 20,
+		"toFroCharges": 50,
+		"totalCharges": 290,
+		"taxType": null,
+		"taxPercentage": null,
+		"taxAmount": 0,
+		"spareAmount": null,
+		"spareTaxType": null,
+		"spareTaxPercentage": null,
+		"spareTaxAmount": 0,
+		"grandTotal": 290
 	  }
 	}
-	
 ### Delete Asset Report Rest API
 This API is to delete the Report for logged ticket.  
 #### Request: DELETE /api/assetlog/report/{logId} 	
