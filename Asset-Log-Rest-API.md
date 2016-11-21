@@ -99,7 +99,11 @@ This API is to get the assigned ticket for asset log for passed logID.
 		  "expServiceDateTime": "07/11/2016 05:30:00",
 		  "workType": "breakdown",
 		  "plannedHours": 8,
-		  "status": "NEW"
+		  "status": "COMPLETE",
+		  "startDateTime": "07/11/2016 11:36:42",
+		  "startAddress": "hsr layout",
+		  "endDateTime": "07/11/2016 11:37:04",
+		  "endAddress": "hsr lauout"
 		},
 		{
 		  "log": null,
@@ -112,7 +116,11 @@ This API is to get the assigned ticket for asset log for passed logID.
 		  "expServiceDateTime": "24/11/2016 12:30:00",
 		  "workType": "Sale",
 		  "plannedHours": 2,
-		  "status": "NEW"
+		  "status": "NEW",
+		  "startDateTime": null,
+		  "startAddress": null,
+		  "endDateTime": null,
+		  "endAddress": null
 		}
 	  ]
 	}
