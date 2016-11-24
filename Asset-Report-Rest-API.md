@@ -56,17 +56,20 @@ This API is to get the Report for logged ticket.
 		"fallowUpAction": "Contact sales team for new battery",
 		"clientFallowUpAction": null,
 		"clientRemarks": "",
-		"status": "A"
+		"status": "DONE",
+		"reportGenarated": "invoice_1.pdf",
+		"reportGenaratedType": "application/pdf"
 	  },
 	  "reportLog": [
 		{
 		  "reportId": 1,
 		  "serviceEngineer": 3,
+		  "serviceEngineerName": "vinayak.s.mumbai+4@gmail.com",
 		  "dateTime": "24/11/2016 12:30:00",
 		  "timeIn": "24/11/2016 12:30:00",
 		  "timeOut": "24/11/2016 03:30:00",
 		  "travelTime": "02:30:20",
-		  "status": "A",
+		  "status": "ACTIVE",
 		  "reason": "Testing update",
 		  "actionToTake": null
 		}
@@ -75,19 +78,6 @@ This API is to get the Report for logged ticket.
 		"statusCode": 1,
 		"msg": "SUCCESS",
 		"spares": [
-		  {
-			"spareId": 2,
-			"reportId": 1,
-			"spareNo": 3,
-			"spaceName": "Scru",
-			"chargeble": "F",
-			"rate": 100,
-			"quantity": 11,
-			"amount": 1100,
-			"otherAmout": 100,
-			"dcNo": "dc-1",
-			"dcdateTime": "24/11/2016 12:30:00"
-		  },
 		  {
 			"spareId": 3,
 			"reportId": 1,
@@ -102,7 +92,7 @@ This API is to get the Report for logged ticket.
 			"dcdateTime": "24/11/2016 12:30:00"
 		  }
 		],
-		"spareTotal": 2300
+		"spareTotal": 1100
 	  },
 	  "reportCharge": {
 		"reportId": 1,
@@ -201,21 +191,22 @@ This API is to get the Report log for logid.
 
 #### Response:
 	{
-		  "statusCode": 1,
-		  "msg": "SUCCESS",
-		  "reportLog": [
-			{
-			  "reportId": 1,
-			  "serviceEngineer": 3,
-			  "dateTime": "24/11/2016 12:30:00",
-			  "timeIn": "24/11/2016 12:30:00",
-			  "timeOut": "24/11/2016 03:30:00",
-			  "travelTime": "02:30:20",
-			  "status": "A",
-			  "reason": "Testing update",
-			  "actionToTake": null
-			}
-		  ]
+	  "statusCode": 1,
+	  "msg": "SUCCESS",
+	  "reportLog": [
+		{
+		  "reportId": 1,
+		  "serviceEngineer": 3,
+		  "serviceEngineerName": "vinayak.s.mumbai+4@gmail.com",
+		  "dateTime": "24/11/2016 12:30:00",
+		  "timeIn": "24/11/2016 12:30:00",
+		  "timeOut": "24/11/2016 03:30:00",
+		  "travelTime": "02:30:20",
+		  "status": "ACTIVE",
+		  "reason": "Testing update",
+		  "actionToTake": null
+		}
+	  ]
 	}
 	
 ### Delete Asset Report log Rest API
