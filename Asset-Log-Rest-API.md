@@ -43,14 +43,46 @@ This API is to get the logged ticket for asset. You can filter the result by pas
 		  "logId": 1,
 		  "companyId": 1,
 		  "clientId": 2,
+		  "clientCode": "TRO",
 		  "assetId": 1,
-		  "logCreatedDate": "01/06/2016 05:30:00",
+		  "machineName": "Laptop",
+		  "logCreatedDate": "01/06/2016",
 		  "maintainanceType": "Planned",
 		  "assetProblem": "battery is not working",
 		  "criticality": "MEDIUM",
 		  "logThrough": "APP",
 		  "comments": "battery is not charing and it looks like it is dead",
 		  "status": "INPROGRESS"
+		},
+		{
+		  "logId": 2,
+		  "companyId": 1,
+		  "clientId": 2,
+		  "clientCode": "TRO",
+		  "assetId": 1,
+		  "machineName": "Laptop",
+		  "logCreatedDate": "01/06/2016",
+		  "maintainanceType": "Planned",
+		  "assetProblem": "Machin not working ",
+		  "criticality": "MEDIUM",
+		  "logThrough": "APP",
+		  "comments": "Machine Broken down and is not working from last 10 days. Your engineet look into but still no solution is provided",
+		  "status": "INPROGRESS"
+		},
+		{
+		  "logId": 3,
+		  "companyId": 1,
+		  "clientId": 2,
+		  "clientCode": "TRO",
+		  "assetId": 1,
+		  "machineName": "Laptop",
+		  "logCreatedDate": "01/06/2016",
+		  "maintainanceType": "Planned",
+		  "assetProblem": "Machin not working ",
+		  "criticality": "MEDIUM",
+		  "logThrough": "APP",
+		  "comments": "Machine Broken down and is not working from last 10 days. Your engineet look into but still no solution is provided",
+		  "status": "NEW"
 		}
 	  ]
 	}
