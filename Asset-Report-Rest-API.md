@@ -64,7 +64,7 @@ This API is to get the Report for logged ticket.
 		{
 		  "reportId": 1,
 		  "serviceEngineer": 3,
-		  "serviceEngineerName": "vinayak.s.mumbai+4@gmail.com",
+		  "serviceEngineerName": "vinayak4",
 		  "dateTime": "24/11/2016 12:30:00",
 		  "timeIn": "24/11/2016 12:30:00",
 		  "timeOut": "24/11/2016 03:30:00",
